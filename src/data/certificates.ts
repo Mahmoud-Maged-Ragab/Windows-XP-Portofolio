@@ -10,6 +10,7 @@ export const CERTIFICATE_CATEGORIES: CertificateCategory[] = [
   { id: "business", label: "Business" },
   { id: "language", label: "Language" },
   { id: "health", label: "Health & Wellness" },
+  { id: "Front-End Development", label: "Front-End Development" },
 ];
 
 /**
@@ -146,7 +147,7 @@ export const CERTIFICATES: Certificate[] = [
     organization: " NextGen Institute (NGI)",
     provider: " NextGen Institute (NGI)",
     date: "2026-10",
-    category: "language",
+    category: "Front-End Development",
     file: "/certificates/NGI-FE-041-Mahmoud-Maged-Mahmoud-Ragab.pdf",
     fileType: "pdf",
     description:
