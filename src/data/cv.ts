@@ -11,7 +11,7 @@ import { CVData } from "@/types";
  */
 /** The CV lives on Google Drive; every CV/resume link opens it in a new tab. */
 export const CV_URL =
-  "https://drive.google.com/file/d/1xcPDDQv0g2FpAe3avZrx25I8ydcP8tE1/view?usp=sharing";
+  "https://drive.google.com/file/d/1J1PdJ7ht4Y27Esl_gTjJWAMBIHSaPAG5/view?usp=sharing";
 
 export const CV: CVData = {
   name: "Mahmoud Maged Ragab",
@@ -83,15 +83,6 @@ export const CV: CVData = {
       ],
     },
     {
-      role: "PHP Laravel Intern",
-      company: "Pan Arab Media",
-      period: "2026",
-      bullets: [
-        "Gained hands-on backend development exposure using PHP and the Laravel framework.",
-        "Built and maintained web application features within an existing production codebase, working with Laravel's MVC structure and routing.",
-      ],
-    },
-    {
       role: "Customer Support & Automation (Part-Time)",
       company: "Beeviro",
       period: "2026 – Present",
@@ -99,6 +90,25 @@ export const CV: CVData = {
         "Support and maintain the company's web-builder platform and automation workflows.",
         "Work with AI chatbot tooling to streamline customer interactions and reduce manual support workload.",
         "Handle customer support operations, applying platform and automation knowledge to resolve technical and user issues.",
+      ],
+    },
+    {
+      role: "FrontEnd Developer (Remote)",
+      company: "NextGen Institute",
+      period: "2026 – Present",
+      bullets: [
+        "Develop and maintain responsive, user-friendly web interfaces using HTML, CSS and Javascript",
+        "Build interactive website components and implement front-end functionality to enhance user experience.",
+        "Collaborate on improving website layouts, performance, responsiveness and cross-browser compatibility.",
+      ],
+    },
+    {
+      role: "PHP Laravel Intern",
+      company: "Pan Arab Media",
+      period: "2026",
+      bullets: [
+        "Gained hands-on backend development exposure using PHP and the Laravel framework.",
+        "Built and maintained web application features within an existing production codebase, working with Laravel's MVC structure and routing.",
       ],
     },
     {

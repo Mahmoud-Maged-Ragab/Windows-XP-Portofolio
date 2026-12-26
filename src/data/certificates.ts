@@ -130,7 +130,8 @@ export const CERTIFICATES: Certificate[] = [
   },
   {
     id: "auc-english-for-effective-communication-a2d",
-    title: "Certificate of Achievement in English for Effective Communication (A2D)",
+    title:
+      "Certificate of Achievement in English for Effective Communication (A2D)",
     organization: "The American University in Cairo",
     provider: "School of Continuing Education",
     category: "language",
@@ -138,5 +139,17 @@ export const CERTIFICATES: Certificate[] = [
     fileType: "image",
     description:
       "Certificate of Achievement at Beginner level issued by the AUC School of Continuing Education, an accredited IACET provider. The certificate itself states no date.",
+  },
+  {
+    id: "NextGen_Institute",
+    title: "FRONT END DEVELOPMENT INTERNSHIP PROGRAM",
+    organization: " NextGen Institute (NGI)",
+    provider: " NextGen Institute (NGI)",
+    date: "2026-10",
+    category: "language",
+    file: "/certificates/NGI-FE-041-Mahmoud-Maged-Mahmoud-Ragab.pdf",
+    fileType: "pdf",
+    description:
+      "at NextGen Institute (NGI), comprising 30 hours of trainingdesigned to develop technical knowledge and practical skills in the selected field.",
   },
 ];
